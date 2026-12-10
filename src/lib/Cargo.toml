@@ -2,6 +2,7 @@
 name = "wasmsign2-rules"
 version = "0.1.0"
 edition = "2021"
+include = ["/src/**/*.rs"]
 
 [dependencies]
 regex = "1.12"

@@ -2,6 +2,7 @@
 name = "wasmsign2-rules-cli"
 version = "0.1.0"
 edition = "2021"
+include = ["/src/cli/**/*.rs", "/README.md"]
 
 [[bin]]
 name = "wasmsign2-rules"
