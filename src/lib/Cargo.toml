@@ -5,7 +5,7 @@ edition = "2021"
 include = ["/src/**/*.rs"]
 
 [dependencies]
-regex = "1.12"
+regex = "1.13"
 serde = { version = "1.0", features = ["derive"] }
 serde_yml = "0.0.12"
 thiserror = "2"
